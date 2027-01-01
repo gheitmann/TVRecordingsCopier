@@ -1,5 +1,13 @@
 # TV Recordings Copier and Deleter 1.2.0.999 for MediaPortal 1.39
 
+## Original project
+
+- Original repository: https://www.team-mediaportal.com/extensions/plugins/television/recordings-copier-and-deleter
+- Original author(s): DJBlu
+- Licence: Freeware / GNU General Public License (per the original extension listing).
+- This repository is an unofficial MediaPortal 1.39 port maintained by the
+  Mediaportal-Plugin-Team. All credit for the original work remains with its authors.
+
 Compatibility port of TV Recordings Copier and Deleter: no source code was publicly available; the original plugin binary from the upstream package is redistributed unchanged except for the assembly-level `CompatibleVersion("1.39.0.0")` attribute added with Mono.Cecil.
 
 | Item | Value |
